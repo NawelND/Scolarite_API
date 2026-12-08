@@ -1,0 +1,11 @@
+
+
+tests:
+  nbEtudiants: 10000
+
+
+scolarite:
+  Responsable:
+    prenom: Salif
+    nom: Sene
+    email : ssene@ept.edu.sn
