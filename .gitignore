@@ -43,3 +43,8 @@ application-local.properties
 
 *.log
 .DS_Store
+src/main/resources/application.yaml
+# Fichiers de configuration sensibles
+src/main/resources/application-dev.yaml
+src/main/resources/application-prod.yaml
+src/main/resources/application-test.yaml
